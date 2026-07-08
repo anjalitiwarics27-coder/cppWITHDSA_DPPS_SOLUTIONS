@@ -1,0 +1,172 @@
+.........................................................................................
+Q1. State True or False for each statement below.
+.........................................................................................
+
+(i) In C++, a double variable can store 3.14, while an int would truncate it
+to 3.
+. . . . . True . . . . . .
+(ii) The modulus operator % works with double operands just like with int
+operands.
+. . . . .False  . . . . . .
+(iii) Blank spaces are allowed inside a variable name in C++ (e.g., my variable
+is valid).
+. . . . . . .False  . . . .
+(iv) The post-increment operator (x++) first uses the current value in the expres-
+sion, then increments it. 
+.......True......
+
+..................................................................................................
+
+Q2. Identify whether each of the following is a valid or invalid C++ variable name. For every
+invalid name, write a brief reason.
+Variable Name Valid / In-valid
+Reason (if invalid)
+
+....................................................................................................
+
+(i) totalMarks  -> Valid 
+(ii) _counter -> Valid 
+(iii) 2ndPlayer  -> InValid   (start with number)
+(iv) player#score -> InValid   (# is used b/w variable name )
+(v) int -> InValid             (use keyword int->integer )
+(vi) Hello World  ->  InValid   (spacing )
+(vii) MAX_SIZE  ->  valid   
+(viii)my,var  ->  InValid      (, b/w the variable name )
+(ix) __x1  ->  Valid 
+(x) Float  -> Valid 
+
+
+...................................................................................................
+
+
+Q3. Choose the correct answer for each part.
+
+
+................................................................................................
+
+
+
+
+(i) What is the result of 17 % 5 in C++?
+A. 3 B. 2 C. 1 D. 0
+ans -> b 
+
+(ii) Which declaration correctly stores 3.14159?
+A. int pi =3.14159;
+B. char pi =3.14159;
+C. double pi =3.14159;
+D. bool pi =3.14159;
+ans -> c
+
+(iii) If int a = 5, b = 2;, what does a / b give?
+A. 2.5 B. 2 C. 3 D. 2.0
+ans -> b 
+
+......................................................................................................
+
+For Q4 to Q10: Write the exact output of each program. If there is a compilation error, write
+“Compilation Error” and state why.
+.....................................................................................................
+
+Q4.
+1 # include < iostream >
+2 using namespace std ;
+3 int main () {
+4 int x = 10;
+5 cout << x ++ << endl ;
+6 cout << x << endl ;
+7 return 0;
+8 }
+Output: 
+10
+11
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Q5.
+# include < iostream >
+2 using namespace std ;
+3 int main () {
+4 int x = 10;
+5 cout << ++ x << endl ;
+6 cout << x << endl ;
+7 return 0;
+8 }
+Output:
+11
+11
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Q6.
+1 # include < iostream >
+2 using namespace std ;
+3 int main () {
+4 int a = 7 , b = 3;
+5 cout << a % b << endl ;
+6 cout << ( -7) % 3 << endl ;
+7 return 0;
+8 }
+Output:
+1
+-1
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Q7.
+1 # include < iostream >
+2 using namespace std ;
+3 int main () {
+4 int a = 5;
+5 double b = 2.0;
+6 cout << a / 2 << endl ;
+7 cout << a / b << endl ;
+8 return 0;
+9 }
+Output:
+2
+2.5
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Q8.
+# include < iostream >
+2 using namespace std ;
+3 int main () {
+4 char ch = 'A ';
+5 cout << ch << endl ;
+6 cout << ( int ) ch << endl ;
+7 cout << ch + 1 << endl ;
+8 return 0;
+9 }
+Output:
+A
+65
+66
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+
+Q9.
+1 # include < iostream >
+2 using namespace std ;
+3 int main () {
+4 int x = 5;
+5 int y = x ++ + ++ x ;
+6 cout << y << endl ;
+7 cout << x << endl ;
+8 return 0;
+9 }
+Output: 
+12
+7
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Q10.
+1 # include < iostream >
+2 using namespace std ;
+3 int main () {
+4 double x = 5.9;
+5 int y = ( int ) x ;
+6 cout << y << endl ;
+7 cout << ( int ) 3.99 << endl ;
+8 return 0;
+9 }
+Output:
+5
+3
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+
